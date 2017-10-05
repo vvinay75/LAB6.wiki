@@ -17,8 +17,14 @@ The following tasks with Ionic Framework:
 > ### The user can enter the email and password for the login. 
 ![](https://github.com/vvinay75/LAB6/blob/master/Documentation/login%20page.png?raw=true)
 
+### > Upon successful login. it will redirect to Home page
+![](https://github.com/vvinay75/LAB6/blob/master/Documentation/menu%20and%20search%20web.png?raw=true)
 
+## b) On clicking “Register” button, user should be navigated to “Registration” page “Login” and “Register”
 
+### > The user can enter the basic details and hit register which will redirect to the login page again.
+![](https://github.com/vvinay75/LAB6/blob/master/Documentation/emptyfields.png?raw=true)
+![](https://github.com/vvinay75/LAB6/blob/master/Documentation/registerweb.png?raw=true)
 
 
 
