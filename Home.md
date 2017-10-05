@@ -35,7 +35,23 @@ The following tasks with Ionic Framework:
 ### 2- SoundCloud SDK
 
 ### > The home page looks like below:
+![](https://github.com/vvinay75/LAB6/blob/master/Documentation/searchpage.JPG?raw=true)
+
 ### > The menu tab contains various options. When the user clicks on search option, it shows as below where user can search either the albums or singers.
 ![](https://github.com/vvinay75/LAB6/blob/master/Documentation/menu%20and%20search%20web.png?raw=true)
+
+### > If the user searches with pop singer name, it gives the result as below.
+![](https://github.com/vvinay75/LAB6/blob/master/Documentation/singer%20search.png?raw=true)
+
+### > When the user selects the particular song, a pop up shows up with the option to play and user can either pause the song or close the pop-up window by hitting close option on right corner of the pop-up
+![](https://github.com/vvinay75/LAB6/blob/master/Documentation/popup%20of%20singer%20search%20video.png?raw=true)
+
+### > When user hits the browse option in the menu on left hand side: The result displays with various options like different kinds of music. User have an option directly to select and listen to the music.
+![](https://github.com/vvinay75/LAB6/blob/master/Documentation/different%20languages%20web.png?raw=true)
+
+> ### About us option from the menu bar will take the app to the developer site of the Sound cloud
+![](https://github.com/vvinay75/LAB6/blob/master/Documentation/soundcloud.com.png?raw=true)
+
+
 
 
