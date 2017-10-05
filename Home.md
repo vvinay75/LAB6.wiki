@@ -14,7 +14,7 @@ The following tasks with Ionic Framework:
 
 ## a) On clicking “Login” button, user should be navigated to “Home” page
 
-> The user can enter the email and password for the login. 
+> ### The user can enter the email and password for the login. 
 ![](https://github.com/vvinay75/LAB6/blob/master/Documentation/login%20page.png?raw=true)
 
 
