@@ -26,6 +26,16 @@ The following tasks with Ionic Framework:
 ![](https://github.com/vvinay75/LAB6/blob/master/Documentation/emptyfields.png?raw=true)
 ![](https://github.com/vvinay75/LAB6/blob/master/Documentation/registerweb.png?raw=true)
 
+## Homepage having a Mashup using at least Two Web Services. One of them should be from the list of knowledge services and they are different from the two services you used in My Lab 3 assignment.
 
+## The application uses two API
+
+### 1- SoundCloud API - https://developers.soundcloud.com
+
+### 2- SoundCloud SDK
+
+### > The home page looks like below:
+### > The menu tab contains various options. When the user clicks on search option, it shows as below where user can search either the albums or singers.
+![](https://github.com/vvinay75/LAB6/blob/master/Documentation/menu%20and%20search%20web.png?raw=true)
 
 
